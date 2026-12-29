@@ -17,5 +17,5 @@ The program is a console exercise. Nothing here claims a GUI, a database, or a b
 | --- | --- | --- |
 | Uploaded | done | this repository |
 | Explained | done | the README explains what the program does and how it is built |
-| Practiced | done | the program is written, compiled with `-Wall -Wextra -Werror`, and covered by `tests/test_cli.py` |
-| Mastered | **not claimed** | would need the program used for something real, or rebuilt from scratch without notes; neither has happened |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
