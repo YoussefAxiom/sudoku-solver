@@ -39,3 +39,10 @@ Paste a puzzle, for example:
 - Using a helper (`findEmpty`) to pick the next cell, and a check (`isSafe`) for the row, the column and the 3x3 box.
 - Validating the input before solving, so a broken puzzle gets a clear message instead of a wrong answer.
 - Verifying the answer instead of trusting it: the program re-checks the finished grid and the original clues.
+
+## Interview question
+
+**Why does backtracking work for Sudoku, and what is the worst case?**
+
+Because the puzzle has a finite search tree and every guess is checkable immediately against its row, column and box: when a guess makes the grid invalid, that whole branch is dead and can be abandoned. The worst case is exponential in the number of empty cells, which is why the constraint check prunes early, and why the program reports how many guesses it tried.
+
